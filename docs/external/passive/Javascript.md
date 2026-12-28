@@ -104,3 +104,5 @@ Los JS modernos no son archivos estáticos simples. Aquí está el porqué cambi
 ```
 
 > YO TE RECOMIENDO QUE HAGAS TODO A MANO PRIMERO PARA QUE ENTIENDAS QUE HACES. YA SI LO ENTIENDES AUTOMATIZA EL PROCESO PARA MÁS EFICIENCIA
+
+PRUEBAAA https://github.com/francisconeves97/jxscout
