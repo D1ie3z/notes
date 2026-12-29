@@ -256,8 +256,17 @@ Es un flujo que ando puliendo pero conforme lo entiendo es:
 - La carrera del agente: Recon agent -> Exploitation Agent -> Reporting agent
 - Memoria: Donde guardas tus resultados y como los guardas para no saturar al agente.
 
+### Agente y arquitectura
+
+Baisicamente es: Inputs -> Core del agente -> Capacidades (poderes)
+
+![[Pasted image 20261228180452.png]]
 
 
+- **Inputs**: Cli, Contexto (System prompr .md), Skills
+- Core del agente: Modelo y el orquestador
+- Sub-agentes: Mini agentes que pueden usar las tools /poderes (tambien el core del agente lo puede hacer)
+- Capacidades (Aquí va el subagente y los poderes / tools)
 
 
 
