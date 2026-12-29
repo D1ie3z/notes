@@ -61,13 +61,13 @@ Todo mundo de IT conoce Chat GPT o Claude y sino pues ¿Vives debajo de una pied
 
 No voy a entrar a detalle sobre cada uno pero en resumen son proveedores de IA. Tal vez conoces esto:
 
-![GUI de un asistente de IA](./img/Pasted%20image%2020261228140436.png)
+![GUI de un asistente de IA](./img/Pasted%20image%2020261228140436.webp)
 
 Eso es el GUI (Graphical User Interface): interfaz web o de escritorio con pestañas, visores de archivos, árboles de proyecto, previsualizaciones y controles visuales. 
 
 Y esto es el TUI (Interfaz de Texto Interactiva): una app dentro de la terminal con zonas/paneles, bucles de herramientas, diffs y aprobaciones en tiempo real (el modo interactivo por defecto de Claude Code).
 
-![TUI de un asistente de IA](./img/Pasted%20image%2020261228140749.png)
+![TUI de un asistente de IA](./img/Pasted%20image%2020261228140749.webp)
 
 Lo menciono porque vas a ver articulos o PoCs o cosillas que digan en tu TUI haz esto basicamente es esa madre :))
 
@@ -214,7 +214,7 @@ Ya lo he explicado al principio son empleados supon que tienes un departamento d
 
 Imagen del god Json
 
-![Agentes y subagentes](./img/Pasted%20image%2020261228172226.png)
+![Agentes y subagentes](./img/Pasted%20image%2020261228172226.webp)
 
 ### Dale poderes y contexto no seas culero
 
@@ -260,7 +260,7 @@ Es un flujo que ando puliendo pero conforme lo entiendo es:
 
 Baisicamente es: Inputs -> Core del agente -> Capacidades (poderes)
 
-![[Pasted image 20261228180452.png]]
+![Agente y arquitectura](./img/Pasted%20image%2020261228180452.webp)
 
 
 - **Inputs**: Cli, Contexto (System prompr .md), Skills

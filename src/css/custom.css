@@ -239,3 +239,19 @@ code {
   border: 1px solid #00ff00;
   font-family: 'JetBrains Mono', monospace;
 }
+
+/* Imágenes de las notas: nunca más anchas que el contenido y con
+   content-visibility para que el navegador no las decodifique hasta que
+   están cerca del viewport (notas con muchas imágenes pesan mucho de pintar) */
+.markdown img {
+  max-width: 100%;
+  height: auto;
+  content-visibility: auto;
+}
+
+/* Tablas anchas: scroll horizontal dentro de la tabla en lugar de estirar
+   toda la página */
+.markdown table {
+  display: block;
+  overflow-x: auto;
+}
