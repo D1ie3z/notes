@@ -61,13 +61,13 @@ Todo mundo de IT conoce Chat GPT o Claude y sino pues ¿Vives debajo de una pied
 
 No voy a entrar a detalle sobre cada uno pero en resumen son proveedores de IA. Tal vez conoces esto:
 
-![[Pasted image 20261228140436.png]]
+![GUI de un asistente de IA](./img/Pasted%20image%2020261228140436.png)
 
 Eso es el GUI (Graphical User Interface): interfaz web o de escritorio con pestañas, visores de archivos, árboles de proyecto, previsualizaciones y controles visuales. 
 
 Y esto es el TUI (Interfaz de Texto Interactiva): una app dentro de la terminal con zonas/paneles, bucles de herramientas, diffs y aprobaciones en tiempo real (el modo interactivo por defecto de Claude Code).
 
-![[Pasted image 20261228140749.png]]
+![TUI de un asistente de IA](./img/Pasted%20image%2020261228140749.png)
 
 Lo menciono porque vas a ver articulos o PoCs o cosillas que digan en tu TUI haz esto basicamente es esa madre :))
 
@@ -214,7 +214,7 @@ Ya lo he explicado al principio son empleados supon que tienes un departamento d
 
 Imagen del god Json
 
-![[Pasted image 20261228172226.png]]
+![Agentes y subagentes](./img/Pasted%20image%2020261228172226.png)
 
 ### Dale poderes y contexto no seas culero
 
@@ -245,6 +245,7 @@ Ejemplos, tal vez alucino. Dime tú ¿Puedes automatizar algo de lo que mencione
 | APIs externas          | ¿Cuanto tiempo te tardas buscando en **shodan**, **censys**?                                                                                                                                                                                                                                                               |
 | Calendario             | Mames pues quiero que me organice una llamada o que... No seas wey, ¿hay ataques programados porque esa es la ventana de ejecución o solo a esa hora sirve ese servicio? ¿El servicio abre una oferta en cierto periodo de tiempo?¿Vulnes en black friday, hacer recon ahí por nuevas funcionalidades? - PROGRAMAR ATAQUES |
 | Proxy                  | Burp, caido, etc... Puedes analizar ese trafico que capturo? Puedes mandar a replay o repeater peticiones validas base al recon que hiciste para explotar manualmente?                                                                                                                                                     |
+
 > Hay más cosas que puedes imaginar **IDENTIFICA TU NECESIDAD**. 
 
 #### Otros poderes
